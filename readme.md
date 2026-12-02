@@ -1,1 +1,1 @@
-Projet de recheerche methodologique, M2 DSC
+Projet de recherche methodologique, M2 DSC
