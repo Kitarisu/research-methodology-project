@@ -1,8 +1,72 @@
-publication venue :
+TARGET VENUE
+============
+Conference: MIDL - International Conference on Medical Imaging with Deep Learning
+Edition:    MIDL 2027, Porto, Portugal (next edition; MIDL 2026 took place in Taipei, 8-10 July 2026)
+Website:    https://midl.io  /  https://2026.midl.io/call-for-papers
+Track:      Short Paper track (up to 3 pages, excluding references)
+Template:   Official MIDL LaTeX template, midl-shortpaper.tex
+            https://github.com/MIDL-Conference/MIDLLatexTemplate
 
-venue :
 
-how did we discover this venue :
+WHY THIS VENUE IS RELEVANT TO OUR WORK
+======================================
+- MIDL is a conference dedicated specifically to deep learning for medical imaging,
+  which is exactly the intersection our study belongs to.
+- The MIDL 2026 call for papers explicitly lists "Transfer learning, domain adaptation,
+  and learning with limited or noisy labels" among its topics of interest.
+  Our research question (does ImageNet pre-training help more when labelled medical
+  data is scarce?) falls directly under this topic.
+- It also lists "Validation and benchmarking" as a topic; our work is an empirical
+  study on a public benchmark (MedMNIST).
 
-how we verified its reputation and relevance :
 
+WHY THE SHORT PAPER TRACK
+=========================
+MIDL has three tracks:
+  - Main track (methodological development): up to 10 pages at submission.
+  - Special track (validation studies): up to 14 pages at submission.
+  - Short papers: up to 3 pages, for early ideas and preliminary results.
+Our work does not propose a new method, so the main track is not appropriate.
+Its nature (an empirical validation of an existing finding in a new data regime)
+is close to the validation-studies track, but our study is small and preliminary
+(one dataset, one architecture, 10 seeds). The short-paper track, intended for
+early ideas, is therefore the most appropriate. A longer version with more datasets
+and architectures could later target the validation-studies track.
+Note: MIDL short papers are presented as posters/spotlights but are not included
+in the conference proceedings.
+
+
+HOW WE FOUND THE VENUE
+======================
+1. Our main reference, Raghu et al. (NeurIPS 2019), is about transfer learning for
+   medical imaging. Searching Google Scholar for related work on "transfer learning
+   medical imaging" and "MedMNIST" showed many papers published at MIDL, MICCAI and
+   IEEE ISBI.
+2. The MedMNIST dataset itself was first published at IEEE ISBI 2021, which pointed us
+   to biomedical imaging venues.
+3. We compared MIDL, MICCAI and ISBI. MICCAI and ISBI cover the whole of medical
+   image computing; MIDL focuses specifically on deep learning for medical imaging,
+   which matches our topic most closely, and it offers a short-paper track suited to
+   preliminary work.
+
+
+HOW WE VERIFIED ITS REPUTATION
+==============================
+- Longevity: MIDL has been held every year since 2018 (Amsterdam 2018, London 2019,
+  Montreal 2020, Lubeck 2021, Zurich 2022, Nashville 2023, Paris 2024,
+  Salt Lake City 2025, Taipei 2026), with Porto 2027 announced (https://midl.io).
+- Indexing: full papers are published in the Proceedings of Machine Learning Research
+  (PMLR), e.g. PMLR vol. 227 (MIDL 2023) and vol. 250 (MIDL 2024), and the conference
+  is indexed in DBLP (https://dblp.org/db/conf/midl/).
+- Peer review: full papers undergo single-blind peer review on OpenReview, with a
+  rebuttal and discussion phase.
+- Recognition: selected MIDL 2023 papers were invited to submit extended versions to a
+  special issue of the journal Medical Image Analysis (PMLR vol. 227 preface).
+- Ranking: MIDL does not appear in the ICORE/CORE conference portal (searched for "MIDL"
+  and "Medical Imaging with Deep Learning" across all ranking editions, ICORE2026 to
+  CORE2008, December 2026). We therefore relied on the other indicators above: annual
+  editions since 2018, proceedings published in PMLR, indexing in DBLP, and peer review
+  with rebuttal on OpenReview.
+- Citation impact: Google Scholar Metrics lists "Medical Imaging with Deep Learning" with
+  an h5-index of 44 and an h5-median of 71 (checked December 2026): at least 44 of its
+  papers from the last five years have each been cited 44 times or more.
