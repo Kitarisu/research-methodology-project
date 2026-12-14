@@ -45,7 +45,7 @@ All experimental settings are in the configuration cell:
 | Dataset | PneumoniaMNIST (MedMNIST v2), official train/val/test splits, 64×64 |
 | Model | ResNet-18 (torchvision), ImageNet weights `IMAGENET1K_V1` vs random init |
 | Training fractions | 100 %, 25 %, 10 %, 5 %, 1 % (stratified subsets) |
-| Seeds | 0, 1, 2 (same subset for both initialisations within a seed) |
+| Seeds | 10 seeds (same subset for both initialisations within a seed 10 reps to better comparison) |
 | Optimiser | Adam, learning rate 1e-3, batch size 64, cross-entropy loss |
 | Budget | at most 2000 steps; validation AUC every 50 steps; early stopping after 6 evaluations without improvement |
 | Test metrics | AUC, macro F1, accuracy |
